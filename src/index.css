@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+	--santoto-primary: #0C3B7B; /* deep blue */
+	--santoto-secondary: #C92F24; /* university red */
+	--santoto-accent: #FFDD00; /* yellow */
+	--santoto-muted: #BEC3CF;
+}
+
+.brand-logo {
+	width: 40px;
+	height: 40px;
+	object-fit: contain;
+}
+
+.brand-title {
+	color: var(--santoto-primary);
+}
+
